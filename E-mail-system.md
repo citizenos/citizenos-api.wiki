@@ -75,4 +75,6 @@ You need to signup with Mailgun - https://www.mailgun.com/. They have awesome fr
   }
 ```
 
+**NOTES:**
+
 * `trap` - where all e-mails are actually sent despite what the "to" line says. Useful for testing and development environments. If `false`, the e-mail is sent to the "to".
