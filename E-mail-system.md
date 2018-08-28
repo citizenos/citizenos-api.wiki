@@ -77,6 +77,7 @@ You can use following providers
 **NOTES:**
 
 * `trap` - where all e-mails are actually sent despite what the "to" line says. Useful for testing and development environments. If `false`, the e-mail is sent to the "to".
+* All possible SMTP configuration options are described here - https://github.com/nodemailer/nodemailer/tree/da2f1d278f91b4262e940c0b37638e7027184b1d#setting-up-smtp
 
 
 ### Mailgun
