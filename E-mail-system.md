@@ -35,6 +35,7 @@ You can use following providers
 
 ### Nodemailer
 
+#### Using Gmail
 ```
   "email": {
     "provider": {
@@ -44,6 +45,27 @@ You can use following providers
         "auth": {
           "user": "GMAILUSER@gamil.com",
           "pass": "GEMAILPASSWORD"
+        }
+      }
+    },
+    "trap": "YOURSPAMBOX@gmail.com",
+    "from": "CitizenOs Dev <YOURSPAMBOX@gmail.com>"
+  }
+```
+
+#### Plain SMTP 
+
+```
+  "email": {
+    "provider": {
+      "name": "nodemailer",
+      "options": {
+        "host": "smtp.gmail.com",
+        "secureConnection": true, 
+        "port": 465,
+        "auth": {
+            "user": "gmail.user@gmail.com",
+            "pass": "userpass"
         }
       }
     },
