@@ -1,6 +1,7 @@
 We use https://github.com/bevacqua/campaign to send e-mails.
 
-Email client source - https://github.com/citizenos/citizenos-api/blob/master/libs/campaign/emailClient.js
+* Email client source - https://github.com/citizenos/citizenos-api/blob/master/libs/campaign/emailClient.js
+* Lib to make up the CitizenOS e-mails and uses `emailClient.js` to send e-mails - https://github.com/citizenos/citizenos-api/blob/master/libs/email.js
 
 # E-mail service provider configuration
 
