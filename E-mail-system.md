@@ -8,17 +8,71 @@ You can use following providers
 * noop - does nothing, emails are sent to emptyness
 * terminal - emails are sent to standard output
 * nodemailer - emails over SMTP
-* mailgun - Mailgun (https://www.mailgun.com/)
+* mailgun - Mailgun (https://www.mailgun.com/). You need to signup with Mailgun but they have awesome free plan, so for most cases it should be more than enough.
+
 
 ## Sample configuration
 
 ### Noop
-...
+
 ```
   "email": {
     "provider": {
       "name": "noop"
     }
   },
-...
 ```
+
+### Terminal
+
+```
+  "email": {
+    "provider": {
+      "name": "terminal"
+    }
+  },
+```
+
+### Nodemailer
+
+```
+  "email": {
+    "provider": {
+      "name": "nodemailer",
+      "options": {
+        "service": "Gmail",
+        "auth": {
+          "user": "GMAILUSER@gamil.com",
+          "pass": "GEMAILPASSWORD"
+        }
+      }
+    },
+    "trap": "YOURSPAMBOX@gmail.com",
+    "from": "CitizenOs Dev <YOURSPAMBOX@gmail.com>"
+  }
+```
+
+**NOTES:**
+
+* `trap` - where all e-mails are actually sent despite what the "to" line says. Useful for testing and development environments. If `false`, the e-mail is sent to the "to".
+
+
+### Mailgun
+
+You need to signup with Mailgun - https://www.mailgun.com/. They have awesome free plan, so for most cases it should be more than enough.
+
+```
+  {
+    "provider": {
+      "name": "mailgun",
+      "options": {
+        "apiKey": "key-YOURAPIKEY",
+        "authority": "YOURDOMAIN.com"
+      }
+    },
+    "from": "CitizenOS <no-reply@YOURDOMAIN.com>",
+    "trap": false
+  }
+```
+
+* `trap` - where all e-mails are actually sent despite what the "to" line says. Useful for testing and development environments. If `false`, the e-mail is sent to the "to".
