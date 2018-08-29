@@ -19,8 +19,14 @@ Requirements:
 * You have static public IP
 * You have dynamic public IP (you're in the cloud or something)
 
-1. You have static public IP
+## You have static public IP
 
-Then you need your proxy to request client certificate for `/api/auth/id` path, add it to the certificate to the `X-SSL-Client-Cert` header pass the request downstream.
+You need:
 
-2. You have dynamic public IP (you're in the cloud or something)
+* Proxy to request client certificate for `POST /api/auth/id`
+* Proxy to write the certificate to `X-SSL-Client-Cert` request header
+* Proxy to pass the request downstream
+
+## You have dynamic public IP (you're in the cloud or something)
+
+
