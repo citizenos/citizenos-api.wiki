@@ -11,7 +11,7 @@
 * Pass the "not a robot test"
 * From left side menu select "Settings" (https://developers.facebook.com/apps/YOUR_FACEBOOK_APP_ID/settings/basic/) and fill all thats required in the form. BUT, special notes:
   * "App ID" & "App Secret" - NOTE THOSE DOWN, needed later in CitizenOS configuration
-  * "Display name" - make sure it's meaningful. User sees it as "Would you like to share your data with <display name> 
+  * "Display name" - make sure it's meaningful. User sees it as "Would you like to share your data with DISPLAY_NAME?" 
   * "App domains" - your domain name without protocol ie "citizenos.myorganization.com"
   * "App icon" - users will see this app icon, it's highly recommended that you have a good one that actually reflects your app. Do not leave it empty.
 * Click on the "Products" (+) icon in the left side menu.
