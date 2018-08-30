@@ -27,6 +27,8 @@ You need:
 * Proxy to write the certificate to `X-SSL-Client-Cert` request header
 * Proxy to pass the request downstream
 
+Server configuration manual from SK - https://www.id.ee/index.php?id=35753
+
 ## You have dynamic public IP (you're in the cloud or something)
 
 You need:
