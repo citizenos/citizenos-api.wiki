@@ -22,6 +22,7 @@
 * Fill in the "Valid OAuth Redirect URIs" - this needs to point to the public url CitizenOS API WITH the `/api/auth/facebook/callback` suffix. For example: `https://api.citizenos.myorganization.com/api/auth/facebook/callback`
 * Click "Save changes"
 * From the top-right of the screen click the gray "OFF" toggle to "ON", the "Status" should say "Live".
+   * **NOTE:** If it does not light up green, it will probably let you know what parts of the configuration are missing.
 
 ## CitizenOS configuration
 
