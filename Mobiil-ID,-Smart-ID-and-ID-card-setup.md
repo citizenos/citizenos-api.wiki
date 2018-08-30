@@ -37,7 +37,6 @@ wget https://sk.ee/upload/files/ESTEID-SK_2015.pem.crt
 cat EE_Certification_Centre_Root_CA.pem.crt ESTEID-SK_2011.pem.crt ESTEID-SK_2011.pem.crt > esteid_bundle.crt
 ```
 * Nginx configuration to for client certificate
-**NOTE:** To my knowledge Nginx does not support client certificate authentication configuration for single location, thus you need to have different server configuration.
 ```
 server {
     listen 443;
@@ -72,6 +71,7 @@ server {
     }
 }
 ```
+**NOTE:** To my knowledge Nginx does not support client certificate authentication configuration for single location, thus you need to have different server configuration.
 
 More reading:
 
