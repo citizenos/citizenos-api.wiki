@@ -23,11 +23,26 @@ Requirements:
 
 You need:
 
-* Proxy to request client certificate for `POST /api/auth/id`
+* Proxy to request client certificate for `POST /api/auth/id`, which means you have to configure the SK root certificate bundle.
 * Proxy to write the certificate to `X-SSL-Client-Cert` request header
 * Proxy to pass the request downstream
 
-Server configuration manual from SK - https://www.id.ee/index.php?id=35753
+Example for on Nginx configuration
+
+* Create the SK EID certificate bundle
+```
+wget https://sk.ee/upload/files/EE_Certification_Centre_Root_CA.pem.crt                                      
+wget https://sk.ee/upload/files/ESTEID-SK_2011.pem.crt
+wget https://sk.ee/upload/files/ESTEID-SK_2015.pem.crt
+cat EE_Certification_Centre_Root_CA.pem.crt ESTEID-SK_2011.pem.crt ESTEID-SK_2011.pem.crt > esteid_bundle.crt
+```
+* Nginx configuration to for client certificate
+
+
+More reading:
+
+* Server configuration manual from SK - https://www.id.ee/index.php?id=35753
+* Server configuration manual for Apache (EST) - https://wiki.itcollege.ee/index.php/ID_kaardiga_autentimine_Apache2_veebiserveriga
 
 ## You have dynamic public IP (you're in the cloud or something)
 
