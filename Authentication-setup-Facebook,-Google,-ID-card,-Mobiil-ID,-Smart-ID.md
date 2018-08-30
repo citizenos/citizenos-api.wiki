@@ -24,7 +24,7 @@
 * From the top-right of the screen click the gray "OFF" toggle to "ON", the "Status" should say "Live".
    * **NOTE:** If it does not light up green, it will probably let you know what parts of the configuration are missing.
 
-## CitizenOS configuration
+## CitizenOS API configuration
 
 TBD
 
