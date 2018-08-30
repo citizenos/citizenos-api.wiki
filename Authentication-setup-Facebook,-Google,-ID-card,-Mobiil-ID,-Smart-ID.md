@@ -1,5 +1,32 @@
 # WORK IN PROGRESS!
 
+# Facebook
+
+## Facebook App configuration
+
+* Go to https://developers.facebook.com/
+* Log in with your Facebook account
+* Choose "My Apps -> Add New App"
+* Fill the form and click "Create App ID"
+* Pass the "not a robot test"
+* From left side menu select "Settings" (https://developers.facebook.com/apps/<yourappid>/settings/basic/) and fill all thats required in the form. BUT, special notes:
+  * "App ID" & "App Secret" - note those down, needed later in CitizenOS configuration
+  * "Display name" - make sure it's meaningful. User sees it as "Would you like to share your data with <display name> 
+  * "App domains" - your domain name without protocol ie "citizenos.myorganization.com"
+  * "App icon" - users will see this app icon, it's highly recommended that you have a good one that actually reflects your app. Do not leave it empty.
+* Click on the "Products" (+) icon.
+* In the "Add a Product" section choose "Facebook Login's" "set-up"
+* Select "Web" to start the setup, of which you just fill the first step:
+  * "Site URL" - Your website url which uses the login ie "citizenos.myorganization.com". **NOTE:** Don't forget to click "Save"
+* Go straight to "Products -> Facebook Login -> Settings" in the left tree (https://developers.facebook.com/apps/<yourappid>/fb-login/settings/)
+* Fill in the "Valid OAuth Redirect URIs" - this needs to point to the public url CitizenOS API WITH the `/api/auth/facebook/callback` suffix. For example: `https://api.citizenos.myorganization.com/api/auth/facebook/callback`
+* Click "Save changes"
+* From the top-right of the screen click the gray "OFF" toggle to "ON", the "Status" should say "Live".
+
+## CitizenOS configuration
+
+TBD
+
 # Mobiil-ID
 
 ## Production
