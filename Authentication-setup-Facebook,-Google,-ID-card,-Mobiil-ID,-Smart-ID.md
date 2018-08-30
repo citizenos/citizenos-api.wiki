@@ -14,7 +14,7 @@
   * "Display name" - make sure it's meaningful. User sees it as "Would you like to share your data with <display name> 
   * "App domains" - your domain name without protocol ie "citizenos.myorganization.com"
   * "App icon" - users will see this app icon, it's highly recommended that you have a good one that actually reflects your app. Do not leave it empty.
-* Click on the "Products" (+) icon.
+* Click on the "Products" (+) icon in the left side menu.
 * In the "Add a Product" section choose "Facebook Login's" "set-up"
 * Select "Web" to start the setup, of which you just fill the first step:
   * "Site URL" - Your website url which uses the login ie "citizenos.myorganization.com". **NOTE:** Don't forget to click "Save"
