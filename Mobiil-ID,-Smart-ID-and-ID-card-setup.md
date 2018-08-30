@@ -14,6 +14,10 @@ Requirements:
 
 # ID-card
 
+You need:
+
+* Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation cause CitizenOS API will reques certificate information from DDS.
+
 2 different setups depending if:
 
 * You have static public IP
