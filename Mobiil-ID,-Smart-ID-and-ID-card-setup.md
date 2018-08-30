@@ -27,7 +27,7 @@ You need:
 * Proxy to write the certificate to `X-SSL-Client-Cert` request header
 * Proxy to pass the request downstream
 
-Example for on Nginx configuration
+### Example for on Nginx configuration
 
 * Create the SK EID certificate bundle
 ```
