@@ -1,7 +1,7 @@
 # Install too complicated
 
 * Too many moving parts, too much to configure
-* No migrations what so ever
+* No DB migrations what so ever
 
 # Own branding
 
