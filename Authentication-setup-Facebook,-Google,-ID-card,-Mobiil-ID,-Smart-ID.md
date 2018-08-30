@@ -15,7 +15,7 @@
   * "App domains" - your domain name without protocol ie "citizenos.myorganization.com"
   * "App icon" - users will see this app icon, it's highly recommended that you have a good one that actually reflects your app. Do not leave it empty.
 * Click on the "Products" (+) icon in the left side menu.
-* In the "Add a Product" section choose "Facebook Login's" "set-up"
+* In the "Add a Product" section choose "Facebook Login" by clicking "Set-up" button
 * Select "Web" to start the setup, of which you just fill the first step:
   * "Site URL" - Your website url which uses the login ie "citizenos.myorganization.com". **NOTE:** Don't forget to click "Save"
 * Go straight to "Products -> Facebook Login -> Settings" in the left tree (https://developers.facebook.com/apps/<yourappid>/fb-login/settings/)
