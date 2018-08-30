@@ -82,6 +82,7 @@ You need:
 
 * A server, that has static IP. SK contract requires it to use their DigiDocService, there is no way out of it.
 * You can either deploy whole app there OR just a micro service that does the client certificate authentication for you - https://github.com/citizenos/id-auth
+* Proxy setup same as above - https://github.com/citizenos/citizenos-api/wiki/Mobiil-ID,-Smart-ID-and-ID-card-setup#example-for-on-nginx-configuration
 * Configure `citizenos-api` to use that service:
 ```
   "services": {
