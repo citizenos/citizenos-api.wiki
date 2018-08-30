@@ -10,7 +10,7 @@
 * Fill the form and click "Create App ID"
 * Pass the "not a robot test"
 * From left side menu select "Settings" (https://developers.facebook.com/apps/<yourappid>/settings/basic/) and fill all thats required in the form. BUT, special notes:
-  * "App ID" & "App Secret" - note those down, needed later in CitizenOS configuration
+  * "App ID" & "App Secret" - NOTE THOSE DOWN, needed later in CitizenOS configuration
   * "Display name" - make sure it's meaningful. User sees it as "Would you like to share your data with <display name> 
   * "App domains" - your domain name without protocol ie "citizenos.myorganization.com"
   * "App icon" - users will see this app icon, it's highly recommended that you have a good one that actually reflects your app. Do not leave it empty.
@@ -26,7 +26,18 @@
 
 ## CitizenOS API configuration
 
-TBD
+* Find your Facebook "App ID" and "App Secret" that you noted down earlier (https://developers.facebook.com/apps/<yourappid>/settings/basic/)
+* Update API configuration (local.json):
+```
+  "passport": {
+    "facebook": {
+      "clientId": "YOUR_FACEBOOK_APP_ID",
+      "clientSecret": "YOUR_FACEBOOK_APP_SECRET"
+    }
+  }
+```
+* Restart the server
+* Test it out
 
 # Mobiil-ID
 
