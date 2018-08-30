@@ -29,7 +29,7 @@ You need:
 
 ### Example for on Nginx configuration
 
-* Create the SK EID certificate bundle
+* Create the SK ESTEID certificate bundle
 ```
 wget https://sk.ee/upload/files/EE_Certification_Centre_Root_CA.pem.crt                                      
 wget https://sk.ee/upload/files/ESTEID-SK_2011.pem.crt
