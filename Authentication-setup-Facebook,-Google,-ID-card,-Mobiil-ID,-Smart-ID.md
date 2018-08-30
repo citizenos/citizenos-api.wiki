@@ -9,7 +9,7 @@
 * Choose "My Apps -> Add New App"
 * Fill the form and click "Create App ID"
 * Pass the "not a robot test"
-* From left side menu select "Settings" (https://developers.facebook.com/apps/<yourappid>/settings/basic/) and fill all thats required in the form. BUT, special notes:
+* From left side menu select "Settings" (https://developers.facebook.com/apps/\<yourappid>/settings/basic/) and fill all thats required in the form. BUT, special notes:
   * "App ID" & "App Secret" - NOTE THOSE DOWN, needed later in CitizenOS configuration
   * "Display name" - make sure it's meaningful. User sees it as "Would you like to share your data with <display name> 
   * "App domains" - your domain name without protocol ie "citizenos.myorganization.com"
