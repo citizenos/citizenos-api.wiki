@@ -55,11 +55,20 @@
   * "Authorized redirect URIs" - this needs to point to your instance of CitizenOS API WITH the `/api/auth/google/callback` suffix. For example: `https://api.citizenos.myorganization.com/api/auth/google/callback`. 
 * Click "Create" and in a popup you should see "Here is your client ID" (ie LOTSOFCHARS.apps.googleusercontent.com) and "Here is your client secret" (ie LOTSOFCHARS). Note those down to add them to CitizenOS API configuration.
 
-
-
-
-
 ## CitizenOS API configuration
+
+* Find your Facebook "Client ID" and "Client secret" that you noted down earlier 
+* Update API configuration (local.json):
+```
+  "passport": {
+    "google": {
+      "clientId": "YOUR_GOOGLE_CLIENT_ID",
+      "clientSecret": "YOUR_GOOGLE_CLIENT_SECRET"
+    }
+  }
+```
+* Restart the server
+* Test it out
  
 
 # Mobiil-ID
