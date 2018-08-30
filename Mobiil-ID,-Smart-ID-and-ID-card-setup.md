@@ -37,7 +37,41 @@ wget https://sk.ee/upload/files/ESTEID-SK_2015.pem.crt
 cat EE_Certification_Centre_Root_CA.pem.crt ESTEID-SK_2011.pem.crt ESTEID-SK_2011.pem.crt > esteid_bundle.crt
 ```
 * Nginx configuration to for client certificate
+**NOTE:** To my knowledge Nginx does not support client certificate authentication configuration for single location, thus you need to have different server configuration.
+```
+server {
+    listen 443;
+    server_name id.yourdomain.com;
 
+    ssl on;
+    ssl_certificate /your/secure/location/id.yourdomain.com.bundle.crt;
+    ssl_certificate_key /your/secure/location/d.yourdomain.com.key;
+    ssl_client_certificate /your/secure/location/esteid_bundle.crt; # generated esteid bundle
+    ssl_verify_client on;
+    ssl_session_cache off;
+    ssl_verify_depth 2;
+
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+
+    ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GCM-SHA256:kEDH+AESGCM:ECDHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-ECDSA-AES256-SHA:DHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA256:DHE-RSA-AES256-SHA256:DHE-DSS-AES256-SHA:DHE-RSA-AES256-SHA:AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA256:AES256-SHA256:AES128-SHA:AES256-SHA:AES:CAMELLIA:DES-CBC3-SHA:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!aECDH:!EDH-DSS-DES-CBC3-SHA:!EDH-RSA-DES-CBC3-SHA:!KRB5-DES-CBC3-SHA';
+
+    ssl_prefer_server_ciphers on;
+
+    location /api/auth/id {
+            expires -1;
+            proxy_pass http://api.yourdomain.com:3000; # CitizenOS API host and port
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-SSL-CLIENT-VERIFY $ssl_client_verify;
+            proxy_set_header X-SSL-CLIENT-CERT $ssl_client_cert;
+    }
+
+    location / {
+        return 444;
+    }
+}
+```
 
 More reading:
 
