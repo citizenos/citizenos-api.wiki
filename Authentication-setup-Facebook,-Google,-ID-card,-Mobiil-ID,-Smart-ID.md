@@ -4,8 +4,7 @@
 
 ## Facebook App configuration
 
-* Go to https://developers.facebook.com/
-* Log in with your Facebook account
+* Log in to https://developers.facebook.com/
 * Choose "My Apps -> Add New App"
 * Fill the form and click "Create App ID"
 * Pass the "not a robot test"
@@ -38,6 +37,30 @@
 ```
 * Restart the server
 * Test it out
+
+# Google
+
+## Google OAuth 2.0 credentials setup
+
+* Log in to https://console.developers.google.com/projectcreate
+* Fill the "Project name" and save.
+* Select your project from the "Select a project" dropdown
+* Click the "-> Go to APIs overview" from the "APIs" section.
+* Click "Credentials" from the left side menu.
+* Click "OAuth consent screen" tab from the right and fill the form.
+* Go to "Credentials" and choose "Create credentials -> OAuth client ID"
+* Choose "Web application" as application type and fill the form:
+  * "Name" - name that describes it well. For example "CitizenOS Google Auth PRODUCTION"
+  * "Authorized JavaScript origins" - NOT NEEDED, there are no browser requests directly to Google domain, all requests are from CitizenOS API
+  * "Authorized redirect URIs" - this needs to point to your instance of CitizenOS API WITH the `/api/auth/google/callback` suffix. For example: `https://api.citizenos.myorganization.com/api/auth/google/callback`. 
+* Click "Create" and in a popup you should see "Here is your client ID" (ie LOTSOFCHARS.apps.googleusercontent.com) and "Here is your client secret" (ie LOTSOFCHARS). Note those down to add them to CitizenOS API configuration.
+
+
+
+
+
+## CitizenOS API configuration
+ 
 
 # Mobiil-ID
 
