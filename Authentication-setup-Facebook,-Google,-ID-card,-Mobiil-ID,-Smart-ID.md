@@ -54,6 +54,7 @@
   * "Authorized JavaScript origins" - NOT NEEDED, there are no browser requests directly to Google domain, all requests are from CitizenOS API
   * "Authorized redirect URIs" - this needs to point to your instance of CitizenOS API WITH the `/api/auth/google/callback` suffix. For example: `https://api.citizenos.myorganization.com/api/auth/google/callback`. 
 * Click "Create" and in a popup you should see "Here is your client ID" (ie LOTSOFCHARS.apps.googleusercontent.com) and "Here is your client secret" (ie LOTSOFCHARS). Note those down to add them to CitizenOS API configuration.
+* Enable Google+ API at https://console.developers.google.com/apis/library/plus.googleapis.com by clicking "ENABLE".
 
 ## CitizenOS API configuration
 
