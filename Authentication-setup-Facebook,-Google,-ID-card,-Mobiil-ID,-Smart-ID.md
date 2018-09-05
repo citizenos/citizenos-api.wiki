@@ -159,6 +159,8 @@ You need:
 
 # Mobiil-ID
 
+**NOTE:** DigiDocService requires a static public IP in production environment, BUT not in testing environment.
+
 ## Citizen OS API instance has STATIC PUBLIC IP
 
 * Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. You can use test service without a contract.
