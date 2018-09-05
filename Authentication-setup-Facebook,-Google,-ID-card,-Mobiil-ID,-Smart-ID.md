@@ -80,10 +80,10 @@ You need:
 
 2 different setups depending if:
 
-* You have static public IP
-* You have dynamic public IP (you're in the cloud or something)
+* Your Citizen OS API instance has STATIC PUBLIC IP
+* Your Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
 
-## You have static public IP
+## Your Citizen OS API instance has STATIC PUBLIC IP
 
 You need:
 
@@ -140,7 +140,7 @@ More reading:
 * Server configuration manual from SK - https://www.id.ee/index.php?id=35753
 * Server configuration manual for Apache (EST) - https://wiki.itcollege.ee/index.php/ID_kaardiga_autentimine_Apache2_veebiserveriga
 
-## You have dynamic public IP (you're in the cloud or something)
+## Your Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
 
 You need:
 
