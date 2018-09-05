@@ -281,6 +281,7 @@ server {
         proxy_set_header Authorization ""; #Hide the authroization header from upstream
    }
 }
+```
 * Configure Citizen OS API to use it:
 ```
 "services": {
