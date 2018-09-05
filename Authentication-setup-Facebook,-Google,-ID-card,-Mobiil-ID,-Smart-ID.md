@@ -233,7 +233,7 @@ server {
 ## Further reading
 
 * Testing the services - https://www.id.ee/index.php?id=35755
-* For MID you can only use these numbers - https://github.com/SK-EID/dds-documentation/wiki/Test-number-for-automated-testing-in-DEMO
+* In testing environment (demo) you can use only use these numbers for MID - https://github.com/SK-EID/dds-documentation/wiki/Test-number-for-automated-testing-in-DEMO
 
 # Smart-ID
 
