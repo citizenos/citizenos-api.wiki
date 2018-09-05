@@ -164,7 +164,7 @@ You need:
 
 **NOTE:** DigiDocService requires a static public IP in production environment, BUT not in testing environment.
 
-## Citizen OS API instance has STATIC PUBLIC IP
+## Your Citizen OS API instance has STATIC PUBLIC IP
 
 * Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. You can use test service without a contract.
 * Citizen OS API configuration:
@@ -187,7 +187,7 @@ You need:
    }
    ```
 
-## Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
+## Your Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
 
 Out of luck, you do need static public IP for using DDS services.
 
@@ -243,7 +243,7 @@ server {
 
 **NOTE:** DigiDocService requires a static public IP in production environment, BUT not in testing environment.
 
-## Citizen OS API instance has STATIC PUBLIC IP
+## Your Citizen OS API instance has STATIC PUBLIC IP
 
 * Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. Choose "I want to support Smart-ID in my services". You can use test service without a contract.
 * Citizen OS API configuration:
@@ -266,7 +266,7 @@ server {
    }
    ```
 
-## Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
+## Your Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
 
 Out of luck, you do need static public IP for using DDS services.
 
