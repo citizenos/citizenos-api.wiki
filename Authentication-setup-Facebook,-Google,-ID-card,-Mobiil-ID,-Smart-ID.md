@@ -1,5 +1,3 @@
-# WORK IN PROGRESS!
-
 # Facebook
 
 ## Facebook App configuration
@@ -157,6 +155,10 @@ You need:
     }
   }
 ```
+
+## Further reading
+
+* Testing the services - https://www.id.ee/index.php?id=35755
 
 # Mobiil-ID
 
