@@ -230,6 +230,11 @@ server {
   }
 ``` 
 
+## Further reading
+
+* Testing the services - https://www.id.ee/index.php?id=35755
+* For MID you can only use these numbers - https://github.com/SK-EID/dds-documentation/wiki/Test-number-for-automated-testing-in-DEMO
+
 # Smart-ID
 
 
