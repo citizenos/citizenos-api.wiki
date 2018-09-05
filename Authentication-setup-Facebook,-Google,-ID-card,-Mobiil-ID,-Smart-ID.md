@@ -243,6 +243,26 @@ server {
 
 ## Citizen OS API instance has STATIC PUBLIC IP
 
+* Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. Choose "I want to support Smart-ID in my services". You can use test service without a contract.
+* Citizen OS API configuration:
+   * Production
+   ```
+   "smartId": {
+     "hostname": "rp-api.smart-id.com",
+     "apiPath": "/v1",
+     "relyingPartyUUID": "YOUR_RELYING_PARTY_UUID",
+     "replyingPartyName": "YOUR_RELYING_PARTY_NAME"
+   }
+   ```
+   * Test/development
+   ```
+   "smartId": {
+     "hostname": "sid.demo.sk.ee",
+     "apiPath": "/smart-id-rp/v1",
+     "relyingPartyUUID": "00000000-0000-0000-0000-000000000000",
+     "replyingPartyName": "DEMO"
+   }
+   ```
 
 ## Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
 
