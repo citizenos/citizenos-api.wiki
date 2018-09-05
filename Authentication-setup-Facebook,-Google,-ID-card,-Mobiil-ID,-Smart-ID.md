@@ -189,6 +189,7 @@ You need:
 
 Out of luck, you do need static public IP for using DDS services.
 
+* Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. You can use test service without a contract.
 * Create a reverse proxy in an environment with static public IP. Proxy configuration example using Nginx:
 ```
 server {
