@@ -168,7 +168,7 @@ You need:
    "services": {
      "digiDoc": {
        "serviceWsdlUrl": "https://digidocservice.sk.ee/?wsdl",
-       "serviceName": "<SERVICE NAME IN CONTRACT>"
+       "serviceName": "YOUR_SERVICE_NAME_IN_CONTRACT"
      }
    },
    ```
@@ -222,7 +222,7 @@ server {
   "services": {
     "digiDoc": {
       "serviceWsdlUrl": "https://ddsproxy.yourdomain.com:8000/?wsdl",
-      "serviceName": "<SERVICE NAME IN CONTRACT>",
+      "serviceName": "YOUR_SERVICE_NAME_IN_CONTRACT",
       "token": "YOUR_SECRET_TOKEN_DEFINED_IN_PROXY_CONFIG"
     }
   }
