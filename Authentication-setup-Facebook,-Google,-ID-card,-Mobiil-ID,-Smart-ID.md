@@ -151,8 +151,8 @@ You need:
 ```
   "services": {
     "idCard": {
-      "serviceUrl": "https://dev.id.citizenos.com:3002/info",
-      "apiKey": "APIKEYFORMASSES"
+      "serviceUrl": "https://id-auth.yourdomain.com:3002/info",
+      "apiKey": "ID_AUTH_API_KEY"
     }
   }
 ```
