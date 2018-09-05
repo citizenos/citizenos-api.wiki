@@ -239,4 +239,46 @@ server {
 
 # Smart-ID
 
+**NOTE:** DigiDocService requires a static public IP in production environment, BUT not in testing environment.
 
+## Citizen OS API instance has STATIC PUBLIC IP
+
+
+## Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
+
+Out of luck, you do need static public IP for using DDS services.
+
+* Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. You can use test service without a contract.
+* Create a reverse proxy in an environment with static public IP. Proxy configuration example using Nginx:
+```
+server {
+    listen 8001;
+    server_name smartidproxy.yourdomain.com;
+    
+    ssl on;
+    ssl_certificate /your/secure/location/smartidproxy.yourdomain.com.bundle.crt;
+    ssl_certificate_key /your/secure/location/smartidproxy.yourdomain.com.key;
+
+    ssl_session_cache shared:SSL:50m;
+    ssl_session_timeout  5m;
+
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+
+    ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GCM-SHA256:kEDH+AESGCM:ECDHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-ECDSA-AES256-SHA:DHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA256:DHE-RSA-AES256-SHA256:DHE-DSS-AES256-SHA:DHE-RSA-AES256-SHA:AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA256:AES256-SHA256:AES128-SHA:AES256-SHA:AES:CAMELLIA:DES-CBC3-SHA:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!aECDH:!EDH-DSS-DES-CBC3-SHA:!EDH-RSA-DES-CBC3-SHA:!KRB5-DES-CBC3-SHA';
+
+    ssl_prefer_server_ciphers on;
+
+    ssl_dhparam /etc/ssl/dhparams.pem;
+
+    location / {
+        if ($http_authorization != 'Bearer YOUR_SECRET_TOKEN_DEFINED_IN_PROXY_CONFIG') {
+            return 401;
+        }
+
+        proxy_pass https://rp-api.smart-id.com;
+        #proxy_pass https://sid.demo.sk.ee;
+        proxy_http_version 1.1;
+        proxy_set_header Authorization ""; #Hide the authroization header from upstream
+   }
+}
+```
