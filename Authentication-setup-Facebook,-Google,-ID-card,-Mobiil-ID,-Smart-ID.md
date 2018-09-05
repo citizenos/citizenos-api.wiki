@@ -281,4 +281,17 @@ server {
         proxy_set_header Authorization ""; #Hide the authroization header from upstream
    }
 }
+* Configure Citizen OS API to use it:
 ```
+"services": {
+    "smartId": {
+      "hostname": "smartidproxy.yourdomain.com:8001",
+      "authorizeToken": "YOUR_SECRET_TOKEN_DEFINED_IN_PROXY_CONFIG",
+      "apiPath": "/v1"
+    }
+}
+```
+
+## Further reading
+
+* Testing the services - https://www.id.ee/index.php?id=35755
