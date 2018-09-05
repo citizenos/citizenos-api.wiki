@@ -108,7 +108,7 @@ server {
 
     ssl on;
     ssl_certificate /your/secure/location/id.yourdomain.com.bundle.crt;
-    ssl_certificate_key /your/secure/location/d.yourdomain.com.key;
+    ssl_certificate_key /your/secure/location/id.yourdomain.com.key;
     ssl_client_certificate /your/secure/location/esteid_bundle.crt; # generated esteid bundle
     ssl_verify_client on;
     ssl_session_cache off;
@@ -159,13 +159,74 @@ You need:
 
 # Mobiil-ID
 
-## Production
+## Citizen OS API instance has STATIC PUBLIC IP
 
-Requirements:
-* Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation
-* STATIC IP
+* Contract with SK to DigiDocService - https://www.sk.ee/en/services/validity-confirmation-services/?service/validity_confirmation. You can use test service without a contract.
+* Citizen OS API configuration:
+   * Production
+   ```
+   "services": {
+     "digiDoc": {
+       "serviceWsdlUrl": "https://digidocservice.sk.ee/?wsdl",
+       "serviceName": "<SERVICE NAME IN CONTRACT>"
+     }
+   },
+   ```
+   * Test/development
+   ```
+   "services": {
+     "digiDoc": {
+       "serviceWsdlUrl": "https://tsp.demo.sk.ee/dds.wsdl",
+       "serviceName": "Testimine"
+     }
+   }
+   ```
 
-## Testing / Development
+## Citizen OS API instance has DYNAMIC PUBLIC IP (cloud)
+
+Out of luck, you do need static public IP for using DDS services.
+
+* Create a reverse proxy in an environment with static public IP. Proxy configuration example using Nginx:
+```
+server {
+    listen 8000;
+    server_name ddsproxy.yourdomain.com;
+
+    ssl on;
+    ssl_certificate /your/secure/location/ddsproxy.yourdomain.com.bundle.crt;
+    ssl_certificate_key /your/secure/location/ddsproxy.yourdomain.com.key;
+
+    ssl_session_cache shared:SSL:50m;
+    ssl_session_timeout  5m;
+
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+
+    ssl_ciphers 'ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:DHE-DSS-AES128-GCM-SHA256:kEDH+AESGCM:ECDHE-RSA-AES128-SHA256:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-ECDSA-AES128-SHA:ECDHE-RSA-AES256-SHA384:ECDHE-ECDSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-ECDSA-AES256-SHA:DHE-RSA-AES128-SHA256:DHE-RSA-AES128-SHA:DHE-DSS-AES128-SHA256:DHE-RSA-AES256-SHA256:DHE-DSS-AES256-SHA:DHE-RSA-AES256-SHA:AES128-GCM-SHA256:AES256-GCM-SHA384:AES128-SHA256:AES256-SHA256:AES128-SHA:AES256-SHA:AES:CAMELLIA:DES-CBC3-SHA:!aNULL:!eNULL:!EXPORT:!DES:!RC4:!MD5:!PSK:!aECDH:!EDH-DSS-DES-CBC3-SHA:!EDH-RSA-DES-CBC3-SHA:!KRB5-DES-CBC3-SHA';
+
+    ssl_prefer_server_ciphers on;
+
+    ssl_dhparam /etc/ssl/dhparams.pem;
+
+    location / {
+        if ($http_authorization != 'Bearer YOUR_SECRET_TOKEN_DEFINED_IN_PROXY_CONFIG') {
+                  return 401;
+        }
+
+        proxy_pass https://digidocservice.sk.ee;
+        proxy_set_header Authorization ""; #Hide the authroization header from upstream
+    }
+}
+```
+* Configure Citizen OS API to use it:
+```
+  "services": {
+    "digiDoc": {
+      "serviceWsdlUrl": "https://ddsproxy.yourdomain.com:8000/?wsdl",
+      "serviceName": "<SERVICE NAME IN CONTRACT>",
+      "token": "YOUR_SECRET_TOKEN_DEFINED_IN_PROXY_CONFIG"
+    }
+  }
+``` 
 
 # Smart-ID
 
