@@ -2,6 +2,7 @@ We use https://github.com/bevacqua/campaign to send e-mails.
 
 * Email client source - https://github.com/citizenos/citizenos-api/blob/master/libs/campaign/emailClient.js
 * Lib to make up the CitizenOS e-mails and uses `emailClient.js` to send e-mails - https://github.com/citizenos/citizenos-api/blob/master/libs/email.js
+* All e-mail layout related files are in `citizenos-api/views/emails` folder.
 
 # E-mail service provider configuration
 
@@ -102,3 +103,10 @@ You need to signup with Mailgun - https://www.mailgun.com/. They have awesome fr
 **NOTES:**
 
 * `trap` - where all e-mails are actually sent despite what the "to" line says. Useful for testing and development environments. If `false`, the e-mail is sent to the "to".
+
+# E-mail layout configuration
+
+All e-mail related files are in `citizenos-api/views/emails` folder.
+
+We offer limited configuration via `citizenos-api/config/emails`, more info here https://github.com/citizenos/citizenos-api/blob/master/config/emails/README.md
+
