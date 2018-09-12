@@ -15,7 +15,18 @@ Moderators that have `userId` and `partnerId` are Partner moderators.
 ### Create
 
 ```
-INSERT INTO "Moderators" ("userId", "createdAt", "updatedAt") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95', NOW(), NOW());
+INSERT INTO "Moderators" (
+  "id",
+  "userId", 
+  "createdAt", 
+  "updatedAt"
+) 
+VALUES (
+  md5(random()::text || clock_timestamp()::text)::uuid,
+  'faccdf47-3c33-47c0-a974-e63a1dc36b95', 
+  NOW(), 
+  NOW()
+);
 ```
 
 Where:
