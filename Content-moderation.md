@@ -1,5 +1,16 @@
 Describes content moderation setup and principles of Citizen OS
 
+# What content can be moderated?
+
+* Arguments (comments) on public Topics
+
+Future:
+
+* Public topics
+* Images (Avatars, EP content)
+
+
+
 # Managing moderators
 
 There are 2 types of moderators:
