@@ -12,8 +12,18 @@ Moderators that have `userId` and `partnerId` are Partner moderators.
 
 ## Create/delete global moderator
 
-Create:
+###Create
+
 `INSERT INTO "Moderators" ("userId") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95')`
 
-Delete:
+Where:
+
+* `faccdf47-3c33-47c0-a974-e63a1dc36b95` - is the `id` from `Users` table.
+
+###Delete
+
 `DELETE FROM "Moderators" WHERE "userId" = 'faccdf47-3c33-47c0-a974-e63a1dc36b95')`
+
+Where:
+
+* `faccdf47-3c33-47c0-a974-e63a1dc36b95` - is the `id` from `Users` table.
