@@ -48,7 +48,7 @@ Where:
 ```
 DELETE FROM "Moderators" 
 WHERE "userId" = 'faccdf47-3c33-47c0-a974-e63a1dc36b95' 
-  AND "partnerId" = '2a666c99-0254-49a6-9a10-b09cbae36f6b'`
+  AND "partnerId" = '2a666c99-0254-49a6-9a10-b09cbae36f6b'
 ```
 
 Where:
