@@ -1,0 +1,19 @@
+Describes content moderation setup and principles of Citizen OS
+
+# Managing moderators
+
+There are 2 types of Moderators:
+* Global moderators - can moderate all Citizen OS content. This is the most common type of moderator, if you host Citizen OS for your own community/company.
+* Partner moderators - can only moderate content of specific Partner. Only relevant if you host Citizen OS and provide a service to Partners. All Partners are registered in `Partners` table.
+
+All moderators are registered in `Moderators` table
+Moderators that have `userId` and NOT `partnerId` global moderators.
+Moderators that have `userId` and `partnerId` are Partner moderators.
+
+## Create/delete global moderator
+
+Create:
+`INSERT INTO "Moderators" ("userId") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95')`
+
+Delete:
+`DELETE FROM "Moderators" WHERE "userId" = 'faccdf47-3c33-47c0-a974-e63a1dc36b95')`
