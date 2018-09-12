@@ -15,7 +15,7 @@ Moderators that have `userId` and `partnerId` are Partner moderators.
 ### Create
 
 ```
-INSERT INTO "Moderators" ("userId") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95');
+INSERT INTO "Moderators" ("userId", "createdAt", "updatedAt") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95', NOW(), NOW());
 ```
 
 Where:
@@ -35,7 +35,7 @@ Where:
 ### Create
 
 ```
-INSERT INTO "Moderators" ("userId", "partnerId") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95', '2a666c99-0254-49a6-9a10-b09cbae36f6b');
+INSERT INTO "Moderators" ("userId", "partnerId", "createdAt", "updatedAt") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95', '2a666c99-0254-49a6-9a10-b09cbae36f6b', NOW(), NOW());
 ```
 
 Where:
