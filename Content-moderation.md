@@ -8,8 +8,13 @@ Future:
 
 * Public topics
 * Images (Avatars, EP content)
+* ..
 
+# Basic moderation principles
 
+* Never delete anything when possible, but hide it from default views. This provides a mechanism to any User to verify if moderation was justified.
+* Community reporting
+* Community up and downvote
 
 # Managing moderators
 
