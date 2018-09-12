@@ -46,7 +46,20 @@ Where:
 ### Create
 
 ```
-INSERT INTO "Moderators" ("userId", "partnerId", "createdAt", "updatedAt") VALUES ('faccdf47-3c33-47c0-a974-e63a1dc36b95', '2a666c99-0254-49a6-9a10-b09cbae36f6b', NOW(), NOW());
+INSERT INTO "Moderators" (
+  "id", 
+  "userId", 
+  "partnerId", 
+  "createdAt", 
+  "updatedAt"
+) 
+VALUES (
+  md5(random()::text || clock_timestamp()::text)::uuid,
+  'faccdf47-3c33-47c0-a974-e63a1dc36b95', 
+  '2a666c99-0254-49a6-9a10-b09cbae36f6b', 
+  NOW(), 
+  NOW()
+);
 ```
 
 Where:
