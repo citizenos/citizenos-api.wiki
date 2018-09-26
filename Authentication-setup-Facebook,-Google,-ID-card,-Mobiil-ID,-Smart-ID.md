@@ -118,6 +118,11 @@ server {
 
     location /api/auth/id {
             expires -1;
+
+            if ($ssl_client_verify != SUCCESS) { 
+                    return 403; 
+            }
+
             proxy_pass http://api.yourdomain.com:3000; # CitizenOS API host and port
             proxy_set_header Host $host;
             proxy_set_header X-Real-IP $remote_addr;
