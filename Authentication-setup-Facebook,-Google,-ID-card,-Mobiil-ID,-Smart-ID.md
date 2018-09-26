@@ -98,6 +98,17 @@ wget https://sk.ee/upload/files/ESTEID-SK_2011.pem.crt
 wget https://sk.ee/upload/files/ESTEID-SK_2015.pem.crt
 cat EE_Certification_Centre_Root_CA.pem.crt ESTEID-SK_2011.pem.crt ESTEID-SK_2015.pem.crt > esteid_bundle.crt
 ```
+* **VERY IMPORTANT** - Your main proxy configuration (yourdomain.com) of Citizen OS API should strip `X-SSL-CLIENT-CERT` header so that session is not created by sending a valid certificate  in the header!
+```
+server {
+    listen 443;
+    server_name yourdomain.com;
+    ...
+    location / {
+        proxy_set_header X-SSL-CLIENT-CERT ""
+    }
+}
+```
 * Nginx configuration to for client certificate
 ```
 server {
@@ -123,7 +134,7 @@ server {
                     return 403; 
             }
 
-            proxy_pass http://api.yourdomain.com:3000; # CitizenOS API host and port
+            proxy_pass http://localhost:3000; # CitizenOS API host and port
             proxy_set_header Host $host;
             proxy_set_header X-Real-IP $remote_addr;
             proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
