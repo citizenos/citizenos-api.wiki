@@ -27,7 +27,7 @@ When a citizenos-api code change requires a DB change, a migration MUST be creat
 
 * Any change in the model MUST be described as a migration. 
 * You MUST test that migration and rollback works.
-* `db/config/database.sql` MUST contain the latest DB structure the code runs on. Created using `npm run dbdump`.
+* `db/config/database.sql` MUST contain the latest DB structure the code runs on. Created using `DATABASE_URL=postgres://citizenos:citizenos@localhost:5432/citizenos npm run dbdump`.
 
 **READ:**
 
