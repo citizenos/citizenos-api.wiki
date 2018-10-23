@@ -16,3 +16,5 @@ There are some shortcuts described in `package.json`:
 * `dbmigrate` - Run migration. Runs Sequelize `db:migrate`.
 * `dbrollback` - Roll back migration. Runs Sequelize `db:migrate:undo`.
 
+These are used as any other NPM script - `npm run <command>`.
+
