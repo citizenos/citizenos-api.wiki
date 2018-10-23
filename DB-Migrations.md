@@ -18,3 +18,12 @@ There are some shortcuts described in `package.json`:
 
 These are used as any other NPM script - `npm run <command>`.
 
+## How migrations are created?
+
+**Please read before going any further:**
+* http://docs.sequelizejs.com/manual/tutorial/migrations.html
+
+**RULES:**
+
+* Any change in the model has to be described as a migration. 
+* You have to test that migration and rollback works.
