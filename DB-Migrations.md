@@ -15,6 +15,7 @@ There are some shortcuts described in `package.json`:
 * `dbstatus` - Migration status. Runs Sequelize `db:migrate:status`.
 * `dbmigrate` - Run migration. Runs Sequelize `db:migrate`.
 * `dbrollback` - Roll back migration. Runs Sequelize `db:migrate:undo`.
+* `dbdump` - Regenerate `db/config/database.sql`. MUST be in sync with the code. Example: `DATABASE_URL=postgres://citizenos:citizenos@localhost:5432/citizenos npm run dbdump`
 
 These are used as any other NPM script - `npm run <command>`.
 
@@ -26,6 +27,7 @@ When a citizenos-api code change requires a DB change, a migration MUST be creat
 
 * Any change in the model MUST be described as a migration. 
 * You MUST test that migration and rollback works.
+* `db/config/database.sql` MUST contain the latest DB structure the code runs on. Created using `npm run dbdump`.
 
 **READ:**
 
