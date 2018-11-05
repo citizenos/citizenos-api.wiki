@@ -29,3 +29,28 @@ Example configuration for peer authentication (unix domain socket):
     }
   }
 ```
+
+### File upload
+
+File upload is used for uploading files where necessary. Eg. include attachments to topics or add user profile or group image.
+Example configuration for file upload:
+```
+*Local*
+   "storage": {
+    "type": "local",
+    "allowedFileTypes": ["txt", "pdf", "doc", "docx", "ddoc", "bdoc", "odf", "odt", "jpg", "jpeg", "img", "png"],
+    "maxFileSize": 50000,
+    "baseFolder": "/path/to/folder/in/file/system/",
+    "baseURL": "https://myhost.site.com/imagefolder/"
+  }
+*Amazon S3*
+   "storage": {
+    "type": "s3",
+    "accessKeyId": "myAccessKeyId",
+    "secretAccessKey": "myAccessKeySecret",
+    "region": "myRegion",
+    "bucket": "myBucket",
+    "allowedFileTypes": ["txt", "pdf", "doc", "docx", "ddoc", "bdoc", "odf", "odt", "jpg", "jpeg", "img", "png"],
+    "maxFileSize": 50000
+  }
+```
