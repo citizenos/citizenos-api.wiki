@@ -6,7 +6,7 @@ Describes content moderation setup and principles of Citizen OS
 
 Future:
 
-* Public topics
+* Public topics - https://github.com/citizenos/citizenos-api/issues/5
 * Images (Avatars, EP content)
 * ..
 
