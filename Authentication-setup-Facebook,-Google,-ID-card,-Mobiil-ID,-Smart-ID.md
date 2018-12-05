@@ -96,7 +96,10 @@ You need:
 wget https://sk.ee/upload/files/EE_Certification_Centre_Root_CA.pem.crt                                      
 wget https://sk.ee/upload/files/ESTEID-SK_2011.pem.crt
 wget https://sk.ee/upload/files/ESTEID-SK_2015.pem.crt
-cat EE_Certification_Centre_Root_CA.pem.crt ESTEID-SK_2011.pem.crt ESTEID-SK_2015.pem.crt > esteid_bundle.crt
+wget http://c.sk.ee/EE-GovCA2018.pem.crt
+wget http://c.sk.ee/esteid2018.pem.crt
+
+cat EE_Certification_Centre_Root_CA.pem.crt ESTEID-SK_2011.pem.crt ESTEID-SK_2015.pem.crt EE-GovCA2018.pem.crt esteid2018.pem.crt > esteid_bundle.crt
 ```
 * **VERY IMPORTANT** - Your main proxy configuration (yourdomain.com) of Citizen OS API should strip `X-SSL-CLIENT-CERT` header so that session is not created by sending a valid certificate  in the header!
 ```
