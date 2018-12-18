@@ -19,6 +19,8 @@ There are some shortcuts described in `package.json`:
 
 These are used as any other NPM script - `npm run <command>`.
 
+**NOTE:** Sequelize migrations use Citizen OS API configuration, so if you run any of those, DB connection configuration is taken from API configuration. You can, as in API, override from env.
+
 ## How to develop with migrations?
 
 When a citizenos-api code change requires a DB change, a migration MUST be created.
