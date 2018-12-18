@@ -38,7 +38,7 @@ When a citizenos-api code change requires a DB change, a migration MUST be creat
 * Create clean DB from "master" forcing DB sync (`FORCE_DB_SYNC=1 mocha ...`)
 * Switch to feature branch and deploy your migration (`DATABASE_URL="postgres://user:password@host:5432/database" npm run dbmigrate`)
 * Run tests with WITHOUT DB sync (`FORCE_DB_SYNC=0 mocha...`)
-* Create latest DB structure to `db/config/database.sql` using DATABASE_URL=postgres://citizenos:citizenos@localhost:5432/citizenos npm run dbdump`.
+* Create latest DB structure to `db/config/database.sql` using `DATABASE_URL=postgres://citizenos:citizenos@localhost:5432/citizenos npm run dbdump`.
 * Run rollback of the migration.
 * Run tests in "master" WITHOUT DB sync (`FORCE_DB_SYNC=0 mocha...`)
 * Merge your latest awesome code back to "master".
