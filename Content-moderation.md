@@ -22,9 +22,9 @@ There are 2 types of moderators:
 * **Global moderators** - can moderate all Citizen OS content. This is the most common type of moderator, if you host Citizen OS for your own community/company.
 * **Partner moderators** - can only moderate content of specific Partner. Only relevant if you host Citizen OS and provide a service to Partners. All Partners are registered in `Partners` table.
 
-All moderators are registered in `Moderators` table
-Moderators that have `userId` and NOT `partnerId` global moderators.
-Moderators that have `userId` and `partnerId` are Partner moderators.
+All moderators are registered in `Moderators` table:
+* Moderators that have `userId` and NOT `partnerId` are global moderators.
+* Moderators that have `userId` and `partnerId` are Partner moderators.
 
 ## Create/delete global moderator
 
