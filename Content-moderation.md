@@ -13,6 +13,7 @@ Future:
 # Basic moderation principles
 
 * To moderate any content, a report has to be made. For example, to moderate an argument, you as a moderator CAN create a report yourself and then from the moderator e-mail use the link to carry out actions. This is to provide visibility - when you report, every moderator gets a moderator e-mail. This means all the moderators have overview what other moderators are doing.
+* Moderator has to choose the violation type and enter a free text explanation.
 * Never delete anything when possible, but hide it from default views, can be made visible on demand. This provides a mechanism to any User to verify if moderation was justified.
 * Community reporting. Any User can report content. Required to choose the violation type and insert a free text explanation why the content is reported.
 * Community up and down vote
