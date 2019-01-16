@@ -7,7 +7,7 @@ Describes content moderation setup and principles of Citizen OS
 Future:
 
 * Public topics - https://github.com/citizenos/citizenos-api/issues/5
-    * While there is no way to moderate from the system, WE DO NOT ENCOURAGE, but if there is an absolute need the database administrator can make a Topic private (`Topics.visibility`) OR mark it as deleted (`Topics.deletedAt`). We do not encourage deleting data. We also recommend notifying all related parties of such actions to provide visibility.
+    * While there is no way to moderate from the system,if there is an absolute need the database administrator can make a Topic private (`Topics.visibility`) OR mark it as deleted (`Topics.deletedAt`). We do not encourage deleting data. We also recommend notifying all related parties of such actions to provide visibility.
 * Images (Avatars, EP content)
 * ..
 
