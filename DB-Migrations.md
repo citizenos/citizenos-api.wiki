@@ -36,7 +36,7 @@ When a citizenos-api code change requires a DB change, a migration MUST be creat
 * Create a feature branch
 * Describe your changes in the MODEL (`/db/models/..`)
 * Test your changes forcing DB sync (`FORCE_DB_SYNC=1 mocha ...`)
-* Describe your changes as a new migration (Manually or use `node_modules/.bin/sequelize model:generate`)
+* Describe your changes as a new migration (Manually or use `node_modules/.bin/sequelize model:generate`. For example: `node_modules/.bin/sequelize model:generate --name User2 --attributes firstName:string,lastName:string,email:string`)
 * Create clean DB from "master" forcing DB sync (`FORCE_DB_SYNC=1 mocha ...`)
 * Switch to feature branch and deploy your migration (`DATABASE_URL="postgres://citizenos:citizenos@localhost:5432/citizenos" npm run dbmigrate`)
 * Run tests with WITHOUT DB sync (`FORCE_DB_SYNC=0 mocha...`)
