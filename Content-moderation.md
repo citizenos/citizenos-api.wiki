@@ -3,11 +3,11 @@ Describes content moderation setup and principles of Citizen OS
 # What content can be moderated?
 
 * Arguments (comments) on public Topics
+* Public topics - https://github.com/citizenos/citizenos-api/issues/5
+    * While there is no way to moderate from the system,if there is an absolute need the database administrator can make a Topic private (`Topics.visibility`) OR mark it as deleted (`Topics.deletedAt`). We do not encourage deleting data. We also recommend notifying all related parties of such actions to provide visibility.
 
 Future:
 
-* Public topics - https://github.com/citizenos/citizenos-api/issues/5
-    * While there is no way to moderate from the system,if there is an absolute need the database administrator can make a Topic private (`Topics.visibility`) OR mark it as deleted (`Topics.deletedAt`). We do not encourage deleting data. We also recommend notifying all related parties of such actions to provide visibility.
 * Images (Avatars, EP content)
 * ..
 
