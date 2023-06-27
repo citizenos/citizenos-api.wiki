@@ -7,7 +7,7 @@ Database migrations are a way to update database structure (migrate) to a new on
 Citizen OS API uses Sequelize ORM and their standard migrations system.
 
 **Please read before going any further:**
-* http://docs.sequelizejs.com/manual/tutorial/migrations.html
+* https://sequelize.org/docs/v6/other-topics/migrations/#creating-the-first-model-and-migration
 
 ### Shortcuts
 
