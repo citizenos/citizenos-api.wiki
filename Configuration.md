@@ -2,7 +2,7 @@ Citizen OS API configuration guidelines
 
 ## DB
 
-We use Sequelize, see the provided configuration options here - http://docs.sequelizejs.com/class/lib/sequelize.js~Sequelize.html#instance-constructor-constructor
+We use Sequelize, see the documentation here - https://sequelize.org/docs/v6/getting-started/
 Code that initiates the DB connection - https://github.com/citizenos/citizenos-api/blob/master/db/models/index.js
 
 ### URL
