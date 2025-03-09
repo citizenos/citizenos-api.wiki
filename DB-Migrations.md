@@ -48,5 +48,5 @@ When a citizenos-api code change requires a DB change, a migration MUST be creat
 
 **READ:**
 
-* http://docs.sequelizejs.com/manual/tutorial/migrations.html
+* https://sequelize.org/docs/v6/other-topics/migrations/
 
